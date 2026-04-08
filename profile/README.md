@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+돈벌때 일해서 벌지마 
+
 <!--
 
 **Here are some ideas to get you started:**
